@@ -1,0 +1,126 @@
+2026-05-13T05:57:36: >>> Adobe Updater Log Begin >>>
+2026-05-13T05:57:36: logFile: = C:\Users\HP\AppData\Local\Adobe\Updater6\aumLib.log
+2026-05-13T05:57:36: logLevel: = 2
+2026-05-13T05:57:36: Vista IE Protected Mode:No
+2026-05-13T05:57:36: In AUMDoPluginAction(...)
+2026-05-13T05:57:36: appIdentifierreader9rdr-en_US
+2026-05-13T05:57:36: Do not have admin priv.
+2026-05-13T05:57:36: ForkUpdater.
+2026-05-13T05:57:37: return code = 0(ESD_ERR_OK)
+2026-05-13T05:58:12: <<< Adobe Updater Log End <<<
+
+
+2026-05-13T05:59:23: >>> Adobe Updater Log Begin >>>
+2026-05-13T05:59:23: logFile: = C:\Users\HP\AppData\Local\Adobe\Updater6\aumLib.log
+2026-05-13T05:59:23: logLevel: = 2
+2026-05-13T05:59:23: Vista IE Protected Mode:No
+2026-05-13T05:59:23: In AUMDoPluginAction(...)
+2026-05-13T05:59:23: appIdentifierreader9rdr-en_US
+2026-05-13T05:59:23: Do not have admin priv.
+2026-05-13T05:59:23: ForkUpdater.
+2026-05-13T05:59:23: return code = 0(ESD_ERR_OK)
+2026-05-13T06:00:30: In AUMTriggerUpdateCheck(...)
+2026-05-13T06:00:30: appIdentifierreader9rdr-en_US
+2026-05-13T06:00:30: appFolderPathC:\Program Files (x86)\Adobe\Reader 9.0\Reader
+2026-05-13T06:00:30: AUMTriggerType = 1
+2026-05-13T06:00:30: appDisplayNameAdobe Reader 9
+2026-05-13T06:00:30: appDisplayLangen_US
+2026-05-13T06:00:30: bOverrideData= true
+2026-05-13T06:00:30: Do not have admin priv.
+2026-05-13T06:00:30: Trigger Update: AppIdentifier: reader9rdr-en_US
+AppFolder: C:\Program Files (x86)\Adobe\Reader 9.0\Reader
+Update Type: =  Scheduled Update
+2026-05-13T06:00:30: Launching AUM.
+2026-05-15T10:50:22: >>> Adobe Updater Log Begin >>>
+2026-05-15T10:50:22: logFile: = C:\Users\HP\AppData\Local\Adobe\Updater6\aumLib.log
+2026-05-15T10:50:22: logLevel: = 2
+2026-05-15T10:50:22: Vista IE Protected Mode:No
+2026-05-15T10:50:22: In AUMDoPluginAction(...)
+2026-05-15T10:50:22: appIdentifierreader9rdr-en_US
+2026-05-15T10:50:22: Do not have admin priv.
+2026-05-15T10:50:22: return code = 0(ESD_ERR_OK)
+2026-05-15T10:50:48: <<< Adobe Updater Log End <<<
+
+
+2026-05-15T10:51:19: >>> Adobe Updater Log Begin >>>
+2026-05-15T10:51:19: logFile: = C:\Users\HP\AppData\Local\Adobe\Updater6\aumLib.log
+2026-05-15T10:51:19: logLevel: = 2
+2026-05-15T10:51:19: Vista IE Protected Mode:No
+2026-05-15T10:51:19: In AUMDoPluginAction(...)
+2026-05-15T10:51:19: appIdentifierreader9rdr-en_US
+2026-05-15T10:51:19: Do not have admin priv.
+2026-05-15T10:51:19: return code = 0(ESD_ERR_OK)
+2026-05-15T10:51:22: <<< Adobe Updater Log End <<<
+
+
+2026-05-15T10:51:42: >>> Adobe Updater Log Begin >>>
+2026-05-15T10:51:42: logFile: = C:\Users\HP\AppData\Local\Adobe\Updater6\aumLib.log
+2026-05-15T10:51:42: logLevel: = 2
+2026-05-15T10:51:42: Vista IE Protected Mode:No
+2026-05-15T10:51:42: In AUMDoPluginAction(...)
+2026-05-15T10:51:42: appIdentifierreader9rdr-en_US
+2026-05-15T10:51:42: Do not have admin priv.
+2026-05-15T10:51:42: return code = 0(ESD_ERR_OK)
+2026-05-15T10:52:50: In AUMTriggerUpdateCheck(...)
+2026-05-15T10:52:50: appIdentifierreader9rdr-en_US
+2026-05-15T10:52:50: appFolderPathC:\Program Files (x86)\Adobe\Reader 9.0\Reader
+2026-05-15T10:52:50: AUMTriggerType = 1
+2026-05-15T10:52:50: appDisplayNameAdobe Reader 9
+2026-05-15T10:52:50: appDisplayLangen_US
+2026-05-15T10:52:50: bOverrideData= true
+2026-05-15T10:52:50: Do not have admin priv.
+2026-05-15T10:52:50: Trigger Update: AppIdentifier: reader9rdr-en_US
+AppFolder: C:\Program Files (x86)\Adobe\Reader 9.0\Reader
+Update Type: =  Scheduled Update
+2026-05-15T10:52:50: 
+2026-05-15T10:52:50: A month has not passed by since last launch of Updater.  Not time to launch.
+2026-05-15T10:52:50: return code = 0(ESD_ERR_OK)
+2026-05-15T12:21:58: <<< Adobe Updater Log End <<<
+
+
+2026-05-20T05:32:52: >>> Adobe Updater Log Begin >>>
+2026-05-20T05:32:52: logFile: = C:\Users\HP\AppData\Local\Adobe\Updater6\aumLib.log
+2026-05-20T05:32:52: logLevel: = 2
+2026-05-20T05:32:52: Vista IE Protected Mode:No
+2026-05-20T05:32:52: In AUMDoPluginAction(...)
+2026-05-20T05:32:52: appIdentifierreader9rdr-en_US
+2026-05-20T05:32:52: Do not have admin priv.
+2026-05-20T05:32:52: ForkUpdater.
+2026-05-20T05:32:52: return code = 0(ESD_ERR_OK)
+2026-05-20T05:33:59: In AUMTriggerUpdateCheck(...)
+2026-05-20T05:33:59: appIdentifierreader9rdr-en_US
+2026-05-20T05:33:59: appFolderPathC:\Program Files (x86)\Adobe\Reader 9.0\Reader
+2026-05-20T05:33:59: AUMTriggerType = 1
+2026-05-20T05:33:59: appDisplayNameAdobe Reader 9
+2026-05-20T05:33:59: appDisplayLangen_US
+2026-05-20T05:33:59: bOverrideData= true
+2026-05-20T05:33:59: Do not have admin priv.
+2026-05-20T05:33:59: Trigger Update: AppIdentifier: reader9rdr-en_US
+AppFolder: C:\Program Files (x86)\Adobe\Reader 9.0\Reader
+Update Type: =  Scheduled Update
+2026-05-20T05:33:59: Launching AUM.
+2026-05-20T08:44:06: >>> Adobe Updater Log Begin >>>
+2026-05-20T08:44:06: logFile: = C:\Users\HP\AppData\Local\Adobe\Updater6\aumLib.log
+2026-05-20T08:44:06: logLevel: = 2
+2026-05-20T08:44:06: Vista IE Protected Mode:No
+2026-05-20T08:44:06: In AUMDoPluginAction(...)
+2026-05-20T08:44:06: appIdentifierreader9rdr-en_US
+2026-05-20T08:44:06: Do not have admin priv.
+2026-05-20T08:44:06: return code = 0(ESD_ERR_OK)
+2026-05-20T08:45:13: In AUMTriggerUpdateCheck(...)
+2026-05-20T08:45:13: appIdentifierreader9rdr-en_US
+2026-05-20T08:45:13: appFolderPathC:\Program Files (x86)\Adobe\Reader 9.0\Reader
+2026-05-20T08:45:13: AUMTriggerType = 1
+2026-05-20T08:45:13: appDisplayNameAdobe Reader 9
+2026-05-20T08:45:13: appDisplayLangen_US
+2026-05-20T08:45:13: bOverrideData= true
+2026-05-20T08:45:13: Do not have admin priv.
+2026-05-20T08:45:13: Trigger Update: AppIdentifier: reader9rdr-en_US
+AppFolder: C:\Program Files (x86)\Adobe\Reader 9.0\Reader
+Update Type: =  Scheduled Update
+2026-05-20T08:45:13: 
+2026-05-20T08:45:13: A month has not passed by since last launch of Updater.  Not time to launch.
+2026-05-20T08:45:13: return code = 0(ESD_ERR_OK)
+2026-05-20T08:46:46: <<< Adobe Updater Log End <<<
+
+

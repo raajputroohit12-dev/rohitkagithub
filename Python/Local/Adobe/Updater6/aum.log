@@ -1,0 +1,103 @@
+2026-05-13T05:57:38: >>> Adobe Updater Log Begin >>>
+2026-05-13T05:57:38: Application Version: 6.2.0.1474
+2026-05-13T05:57:38: cmdline option: -logFile = C:\Users\HP\AppData\Local\Adobe\Updater6\aum.log
+2026-05-13T05:57:38: cmdline option: -logLevel = 2
+2026-05-13T05:57:38: Display Language requested = 
+2026-05-13T05:57:38: Valid AppID added from global xml file = reader9rdr-en_US
+2026-05-13T05:57:38: Could not load adobe_aum2pcd.dll
+2026-05-13T05:57:38: No Startup mode specified.
+2026-05-13T05:57:38: GetAppIDUpdates: getting available update info for AppID: reader9rdr-en_US
+2026-05-13T05:57:38: GetAppIDUpdates: getting .upd file: http://swupmf.adobe.com/manifest/60/win/reader9rdr-en_US.upd
+2026-05-13T05:57:38: GetAppIDUpdates: GetManifestProcessingError = 3
+2026-05-13T05:57:38: GetAppIDUpdates: getting available update info for AppID: AdobeUpdater
+2026-05-13T05:57:38: GetAppIDUpdates: getting .upd file: http://swupmf.adobe.com/manifest/60/win/AdobeUpdater.upd
+2026-05-13T05:57:38: GetAppIDUpdates: GetManifestProcessingError = 3
+2026-05-13T05:57:40: sLaunchMode is = 
+2026-05-13T05:57:40: No manual/schedule workflow to process next
+2026-05-13T05:57:40: <<< Adobe Updater Log End <<<
+
+
+2026-05-13T05:59:23: >>> Adobe Updater Log Begin >>>
+2026-05-13T05:59:23: Application Version: 6.2.0.1474
+2026-05-13T05:59:23: cmdline option: -logFile = C:\Users\HP\AppData\Local\Adobe\Updater6\aum.log
+2026-05-13T05:59:23: cmdline option: -logLevel = 2
+2026-05-13T05:59:23: Display Language requested = en_US
+2026-05-13T05:59:23: Valid AppID added from global xml file = reader9rdr-en_US
+2026-05-13T05:59:23: Could not load adobe_aum2pcd.dll
+2026-05-13T05:59:23: No Startup mode specified.
+2026-05-13T05:59:23: GetAppIDUpdates: getting available update info for AppID: reader9rdr-en_US
+2026-05-13T05:59:24: GetAppIDUpdates: getting .upd file: http://swupmf.adobe.com/manifest/60/win/reader9rdr-en_US.upd
+2026-05-13T05:59:24: GetAppIDUpdates: GetManifestProcessingError = 3
+2026-05-13T05:59:24: GetAppIDUpdates: getting available update info for AppID: AdobeUpdater
+2026-05-13T05:59:24: GetAppIDUpdates: getting .upd file: http://swupmf.adobe.com/manifest/60/win/AdobeUpdater.upd
+2026-05-13T05:59:24: GetAppIDUpdates: GetManifestProcessingError = 3
+2026-05-13T05:59:25: sLaunchMode is = 
+2026-05-13T05:59:25: No manual/schedule workflow to process next
+2026-05-13T05:59:25: <<< Adobe Updater Log End <<<
+
+
+2026-05-13T06:00:30: >>> Adobe Updater Log Begin >>>
+2026-05-13T06:00:30: Application Version: 6.2.0.1474
+2026-05-13T06:00:30: cmdline option: -logFile = C:\Users\HP\AppData\Local\Adobe\Updater6\aum.log
+2026-05-13T06:00:30: cmdline option: -logLevel = 2
+2026-05-13T06:00:30: Display Language requested = en_US
+2026-05-13T06:00:30: Valid AppID added from global xml file = reader9rdr-en_US
+2026-05-13T06:00:30: Could not load adobe_aum2pcd.dll
+2026-05-13T06:00:30: New AUM launched for schedule update...
+2026-05-13T06:00:30: Entering normal workflow...
+2026-05-13T06:00:30: GetAppIDUpdates: getting available update info for AppID: AdobeUpdater
+2026-05-13T06:00:31: GetAppIDUpdates: getting .upd file: http://swupmf.adobe.com/manifest/60/win/AdobeUpdater.upd
+2026-05-13T06:00:31: GetAppIDUpdates: GetManifestProcessingError = 3
+2026-05-13T06:00:31: Result of GetOpenTransaction: = 3
+2026-05-13T06:00:31: sLaunchMode is = 
+2026-05-13T06:00:31: No manual/schedule workflow to process next
+2026-05-13T06:00:31: bDoNormalWF=false
+2026-05-13T06:00:31: bHasPendingMissingComp=false
+2026-05-13T06:00:31: bProcessExpressTrans=true
+2026-05-13T06:00:31: bProcessNormalTrans=false
+2026-05-13T06:00:31: Quitting loop from normal WF, no other workflows to process
+2026-05-13T06:00:31: <<< Adobe Updater Log End <<<
+
+
+2026-05-20T05:32:52: >>> Adobe Updater Log Begin >>>
+2026-05-20T05:32:52: Application Version: 6.2.0.1474
+2026-05-20T05:32:52: cmdline option: -logFile = C:\Users\HP\AppData\Local\Adobe\Updater6\aum.log
+2026-05-20T05:32:52: cmdline option: -logLevel = 2
+2026-05-20T05:32:52: Display Language requested = 
+2026-05-20T05:32:52: Valid AppID added from global xml file = reader9rdr-en_US
+2026-05-20T05:32:52: Could not load adobe_aum2pcd.dll
+2026-05-20T05:32:52: No Startup mode specified.
+2026-05-20T05:32:52: GetAppIDUpdates: getting available update info for AppID: reader9rdr-en_US
+2026-05-20T05:32:53: GetAppIDUpdates: getting .upd file: http://swupmf.adobe.com/manifest/60/win/reader9rdr-en_US.upd
+2026-05-20T05:32:53: GetAppIDUpdates: GetManifestProcessingError = 3
+2026-05-20T05:32:53: GetAppIDUpdates: getting available update info for AppID: AdobeUpdater
+2026-05-20T05:32:53: GetAppIDUpdates: getting .upd file: http://swupmf.adobe.com/manifest/60/win/AdobeUpdater.upd
+2026-05-20T05:32:53: GetAppIDUpdates: GetManifestProcessingError = 3
+2026-05-20T05:32:54: sLaunchMode is = 
+2026-05-20T05:32:54: No manual/schedule workflow to process next
+2026-05-20T05:32:54: <<< Adobe Updater Log End <<<
+
+
+2026-05-20T05:33:59: >>> Adobe Updater Log Begin >>>
+2026-05-20T05:33:59: Application Version: 6.2.0.1474
+2026-05-20T05:33:59: cmdline option: -logFile = C:\Users\HP\AppData\Local\Adobe\Updater6\aum.log
+2026-05-20T05:33:59: cmdline option: -logLevel = 2
+2026-05-20T05:33:59: Display Language requested = en_US
+2026-05-20T05:33:59: Valid AppID added from global xml file = reader9rdr-en_US
+2026-05-20T05:33:59: Could not load adobe_aum2pcd.dll
+2026-05-20T05:33:59: New AUM launched for schedule update...
+2026-05-20T05:33:59: Entering normal workflow...
+2026-05-20T05:33:59: GetAppIDUpdates: getting available update info for AppID: AdobeUpdater
+2026-05-20T05:33:59: GetAppIDUpdates: getting .upd file: http://swupmf.adobe.com/manifest/60/win/AdobeUpdater.upd
+2026-05-20T05:33:59: GetAppIDUpdates: GetManifestProcessingError = 3
+2026-05-20T05:34:00: Result of GetOpenTransaction: = 3
+2026-05-20T05:34:00: sLaunchMode is = 
+2026-05-20T05:34:00: No manual/schedule workflow to process next
+2026-05-20T05:34:00: bDoNormalWF=false
+2026-05-20T05:34:00: bHasPendingMissingComp=false
+2026-05-20T05:34:00: bProcessExpressTrans=true
+2026-05-20T05:34:00: bProcessNormalTrans=false
+2026-05-20T05:34:00: Quitting loop from normal WF, no other workflows to process
+2026-05-20T05:34:00: <<< Adobe Updater Log End <<<
+
+
