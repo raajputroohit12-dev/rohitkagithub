@@ -1,3 +1,40 @@
+
+
+Introduction to Python
+
+Python is a high-level, interpreted, and easy-to-learn programming language created by Guido van Rossum in 1991.
+
+Features of Python :
+
+Simple and easy syntax
+Interpreted language
+Platform independent
+Object-Oriented
+Large library support
+Open source
+Dynamically typed
+
+Applications of Python :
+
+Web Development
+Data Science
+Machine Learning
+Artificial Intelligence
+Automation
+Game Development
+Cyber Security
+
+Variables in Python 👉
+
+Variables are used to store data values.
+
+Rules for Variable Names :-
+
+Must start with a letter or _
+Cannot start with a number
+Cannot contain spaces
+Case-sensitive
+
 print("hello hiii kese ho 😂😂")
 
 >>>>>>>>>>>>>>>>>>>>>>>>>>> variables 😎
